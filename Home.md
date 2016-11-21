@@ -1,4 +1,4 @@
-Welcome to the django-pyadselfservice wiki!
+Welcome to the pyadselfservice wiki!
 
 ## Python Active Directory Self Service (pyadselfservice)
 
