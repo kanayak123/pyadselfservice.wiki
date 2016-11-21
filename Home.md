@@ -1,6 +1,6 @@
 Welcome to the django-pyadselfservice wiki!
 
-# django-pyadselfservice
+# Python Active Directory Self Service (pyadselfservice)
 ## A Python project based on Django framework to perform password reset for Active Directory user accounts through a Web GUI
 
 ### Please refer to this link for documentation
